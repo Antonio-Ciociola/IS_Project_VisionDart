@@ -1,0 +1,6 @@
+.vscode/*
+
+kfold_demo/*
+kfold_dataset/*
+
+*.pt
